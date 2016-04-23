@@ -1,6 +1,9 @@
 Dobrodošli na euroBYTE wiki stranicu 
 
 ***
+##### [Uputstvo za konfiguraciju i postavljanje projekta](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/Uputstvo.pdf)
+
+***
 **Dokumentacija za ETF Travel**
 * [Zapisnik sa intervjua](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/Zapisnik.pdf)
 * [Ponuda sofverskog rješenja](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/Ponuda.pdf)
@@ -8,5 +11,3 @@ Dobrodošli na euroBYTE wiki stranicu
 * [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/Specifikacija_korisnickog_interfejsa.pdf)
 * [Analiza i dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/AnalizaIDizajnSistema.pdf)
 
-***
-##### [Uputstvo za konfiguraciju i postavljanje projekta](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/Uputstvo.pdf)
