@@ -9,4 +9,4 @@ Dobrodošli na euroBYTE wiki stranicu
 * [Analiza i dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/AnalizaIDizajnSistema.pdf)
 
 ***
-* [Uputstvo za konfiguraciju i postavljanje projekta](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/Uputstvo.pdf)
+### [Uputstvo za konfiguraciju i postavljanje projekta](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/Uputstvo.pdf)
