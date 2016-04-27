@@ -13,6 +13,7 @@ Dobrodošli na euroBYTE wiki stranicu
 
 ***
 **Pomoćni materijali**
+
 [Uputstvo za rad na projektu]
 (https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Pomocni%20materijali/Uputstvo_za_rad.pdf)
 
