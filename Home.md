@@ -11,3 +11,8 @@ Dobrodošli na euroBYTE wiki stranicu
 * [Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/Specifikacija_korisnickog_interfejsa.pdf)
 * [Analiza i dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Dokumentacija/AnalizaIDizajnSistema.pdf)
 
+***
+**Pomoćni materijali**
+[Uputstvo za rad na projektu]
+(https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Pomocni%20materijali/Uputstvo_za_rad.pdf)
+
