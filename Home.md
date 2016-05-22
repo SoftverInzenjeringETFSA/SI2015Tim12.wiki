@@ -18,5 +18,5 @@ Dobrodošli na euroBYTE wiki stranicu
 * [Uputstvo za rad na projektu](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/blob/master/Pomocni%20materijali/Uputstvo_za_rad.pdf)
 
 **Aplikacija**
-* [Preuzmite instalaciju sa uputstvom](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/raw/master/iTravel.zip)
+* [Preuzmite instalaciju sa uputstvom](https://github.com/SoftverInzenjeringETFSA/SI2015Tim12/raw/master/iTravel%20Instalacija%20sa%20uputstvom.zip)
 
